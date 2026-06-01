@@ -1,3 +1,35 @@
+
+<div align="right">
+  <details>
+    <summary >🌐 Language</summary>
+    <div>
+      <div align="center">
+        <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=en">English</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=zh-CN">简体中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=zh-TW">繁體中文</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=ja">日本語</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=ko">한국어</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=hi">हिन्दी</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=th">ไทย</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=fr">Français</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=de">Deutsch</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=es">Español</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=it">Italiano</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=ru">Русский</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=pt">Português</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=nl">Nederlands</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=pl">Polski</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=ar">العربية</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=fa">فارسی</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=tr">Türkçe</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=vi">Tiếng Việt</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=id">Bahasa Indonesia</a>
+        | <a href="https://openaitx.github.io/view.html?user=kennethnnabuife&project=auth-flow-kit&lang=as">অসমীয়া</
+      </div>
+    </div>
+  </details>
+</div>
+
 # @kendevelops/auth-flow-kit
 
 A beginner‑friendly authentication toolkit for **React** and **Next.js 13–16 (App Router)**.
